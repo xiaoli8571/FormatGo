@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "本地文件格式转换器：图片、音视频、文本、PDF"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "FormatGo 本地文件格式转换器"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "格式转换"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "FormatGo 格式转换 - 本地文件格式转换器",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}
