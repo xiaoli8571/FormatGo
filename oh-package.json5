@@ -1,4 +1,5 @@
 {
+  "license": "LicenseRef-MITNC-1.0",
   "modelVersion": "6.0.1",
   "description": "FormatGo - HarmonyOS 本地文件格式转换器",
   "dependencies": {

@@ -4,6 +4,6 @@
   "description": "FormatGo 格式转换 - 本地文件格式转换器",
   "main": "",
   "author": "",
-  "license": "",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {}
 }
