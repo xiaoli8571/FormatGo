@@ -27,11 +27,12 @@ export class FileUtil {
       throw new Error('已取消保存');
     }
     const uri = uris[0];
-    const file = fileIo.openSync(uri, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
+    const file: fileIo.File = await fileIo.open(uri,
+      fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
     try {
-      fileIo.writeSync(file.fd, bytes);
+      await fileIo.write(file.fd, bytes);
     } finally {
-      fileIo.closeSync(file);
+      await fileIo.close(file);
     }
     return uri;
   }
